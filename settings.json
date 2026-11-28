@@ -1,0 +1,19 @@
+{
+  "server": {
+    "host": "MCfleetbysauravsmp.aternos.me",
+    "port": 37371,
+    "version": false
+  },
+  "bot": {
+    "username": "MCFleetBot",
+    "auth": "offline"
+  },
+  "antiAFK": {
+    "enabled": true,
+    "interval": 15000
+  },
+  "reconnect": {
+    "enabled": true,
+    "delay": 10000
+  }
+}
