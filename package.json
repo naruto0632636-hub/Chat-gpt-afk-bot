@@ -1,0 +1,12 @@
+{
+  "name": "mcfleet-afk-bot",
+  "version": "1.0.0",
+  "description": "24/7 Aternos AFK Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.1"
+  }
+}
